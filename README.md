@@ -53,7 +53,42 @@ health monitoring applications.
 
 ## Hardware Architecture
 
-Detailed documentation in progress.
+The Rev A mixed-signal PCB is designed for four-probe
+AC impedance measurement, incorporating analog signal
+conditioning, voltage and current sensing, and digital
+data acquisition.
+
+### Rev A Schematic
+
+![Calcite Rev A Schematic](images/Calcite_RevA.svg)
+
+[View full-resolution schematic (PDF)](images/Calcite_RevA.pdf)
+
+[Download editable KiCad schematic](hardware/kicad/Calcite_RevA.kicad_sch)
+
+### PCB Layout
+
+Two-layer mixed-signal PCB integrating the analog
+front end, signal conditioning, and data acquisition
+circuitry.
+
+![PCB Layout](images/pcb-layout.png)
+
+### 3D Board Visualization
+
+| Front View | Back View |
+|:---:|:---:|
+| ![Front](images/pcb-3d-front.png) | ![Back](images/pcb-3d-back.png) |
+
+### Manufacturing
+
+Rev A fabrication and assembly files are available
+in the [manufacturing directory](hardware/manufacturing/).
+
+- Gerber files
+- Plated and non-plated drill files
+- Bill of materials (BOM)
+- Component placement list (CPL)
 
 ## Experimental Results
 
