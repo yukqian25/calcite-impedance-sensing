@@ -30,3 +30,6 @@ __pycache__/
 .env
 private/
 confidential/
+
+# KiCad local version history
+.history/

@@ -1,0 +1,4 @@
+(sym_lib_table
+    (version 7)
+    (lib (name "Calcite_RevA_Custom") (type "KiCad") (uri "${KIPRJMOD}/Calcite_RevA_Custom.kicad_sym") (options "") (descr ""))
+)
