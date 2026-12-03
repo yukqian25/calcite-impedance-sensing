@@ -1,0 +1,32 @@
+# macOS temporary files
+.DS_Store
+
+# KiCad temporary files
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+
+# STM32CubeIDE compiled files
+Debug/
+Release/
+*.elf
+*.o
+*.d
+*.map
+*.list
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# LTspice generated files
+*.raw
+*.log
+
+# Private and confidential files
+.env
+private/
+confidential/
