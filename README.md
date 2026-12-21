@@ -118,7 +118,4 @@ oscilloscope monitored the analog measurement chain.
 | Reconstructed resistance | 987 Ω |
 | Deviation from nominal | 1.30% |
 
-ADC readout, calibration and concrete testing with
-Rev A remain in progress.
-
 [Detailed validation report](validation/2026-12-21/README.md)
