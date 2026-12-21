@@ -45,15 +45,15 @@ while a four-channel oscilloscope simultaneously
 monitored the excitation voltage, buffered sense
 voltages and shunt voltage.
 
-![Calcite Rev A experimental setup](../../images/rev-a/experimental-setup.jpg)
+![Calcite Rev A experimental setup](../../images/experimental-setup.jpg)
 
 ## Assembly photos
 
 | Component side · panel 0002 | Solder side · panel 0004 |
 |---|---|
-| ![Rev A component side](../../images/rev-a/front.jpg) | ![Rev A solder side](../../images/rev-a/back.jpg) |
+| ![Rev A component side](../../images/pcb-actual-front.jpg) | ![Rev A solder side](../../images/pcb-actual-back.jpg) |
 
-![Rev A component detail](../../images/rev-a/detail.jpg)
+![Rev A component detail](../../images/pcb-actual-detail.jpg)
 
 ## Follow-up
 

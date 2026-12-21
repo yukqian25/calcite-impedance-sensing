@@ -97,4 +97,4 @@ On 21 December 2026, the Rev A bench test yielded **987 Ω** for a nominal **1 k
 
 [Bench notes, measurements and board photos](validation/2026-12-21/README.md)
 
-![Assembled Rev A analog front end and ADC](images/rev-a/detail.jpg)
+![Assembled Rev A analog front end and ADC](images/pcb-actual-detail.jpg)
