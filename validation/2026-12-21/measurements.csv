@@ -1,0 +1,22 @@
+stage,measurement,value,unit,notes
+unpowered,probe short,0,ohm,approximate
+unpowered,J3.1 to TP1,0,ohm,approximate
+unpowered,J3.8 to TP3,0,ohm,approximate
+unpowered,TP3 to TP1,121,kohm,
+unpowered,TP4 to TP1,,kohm,rising from 2.3 through 3
+unpowered,TP2 to TP1 initial,4.4,kohm,approximate
+unpowered,TP1 to TP2 reversed,,kohm,fluctuated from 4.4 to 5.2
+unpowered,TP2 to TP1 repeat,4.7,kohm,in circuit
+unpowered,TP3 to TP4,121,kohm,
+supply,open circuit,3.3,V,
+powered,supply voltage,3.299,V,CV
+powered,supply current,10,mA,approximate supply readback
+powered,TP3 relative to TP1,3.3,V,
+powered,TP4 relative to TP1,-2.9,V,corrected setup
+powered,U1 CAP at C3,1.799,V,relative to TP1
+analog,CH1 excitation,499,mVpp,J1.1
+analog,CH2 buffered sense positive,430,mVpp,TP5
+analog,CH3 buffered sense negative,370,mVpp,TP6
+analog,CH4 shunt,304,mVpp,TP2
+analog,MATH differential,63.84,mVpp,CH2 minus CH3 waveform
+digital,DRDY,,,visual observation only

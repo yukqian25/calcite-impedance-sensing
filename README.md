@@ -18,12 +18,13 @@ health monitoring applications.
 ## Project Status
 
 - [x] Initial experimental validation
-- [x] Analog front-end simulation
+- [ ] Analog front-end simulation
 - [x] Schematic design
 - [x] PCB layout
 - [x] ERC and DRC verification
 - [x] PCB fabrication order
-- [ ] PCB bring-up and testing
+- [x] Preliminary Rev A power and analog bring-up
+- [ ] ADC readout over SPI and calibration
 - [ ] Integrated embedded firmware
 - [ ] System-level validation
 
@@ -92,4 +93,8 @@ in the [manufacturing directory](hardware/manufacturing/).
 
 ## Experimental Results
 
-Detailed documentation in progress.
+On 21 December 2026, the Rev A bench test yielded **987 Ω** for a nominal **1 kΩ** resistor. This estimate uses oscilloscope measurements of the buffered sense voltage and shunt voltage. ADC readout and concrete testing with Rev A remain open.
+
+[Bench notes, measurements and board photos](validation/2026-12-21/README.md)
+
+![Assembled Rev A analog front end and ADC](images/rev-a/detail.jpg)
