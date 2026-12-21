@@ -35,6 +35,18 @@ The result falls 13 Ω (1.30%) below nominal. The actual middle resistance and s
 
 During the first rail check, moving the supply leads to the test pads caused a current-limit event. The +1.4 V reading from that setup was discarded. With power fixed at J3 and a DMM on the test pads, the rail readings above repeated.
 
+## Experimental setup
+
+The Rev A PCB was tested using a three-resistor network
+to emulate a four-terminal resistive specimen.
+
+A function generator supplied sinusoidal excitation,
+while a four-channel oscilloscope simultaneously
+monitored the excitation voltage, buffered sense
+voltages and shunt voltage.
+
+![Calcite Rev A experimental setup](../../images/rev-a/experimental-setup.jpg)
+
 ## Assembly photos
 
 | Component side · panel 0002 | Solder side · panel 0004 |
