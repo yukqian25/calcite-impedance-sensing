@@ -93,8 +93,32 @@ in the [manufacturing directory](hardware/manufacturing/).
 
 ## Experimental Results
 
-On 21 December 2026, the Rev A bench test yielded **987 Ω** for a nominal **1 kΩ** resistor. This estimate uses oscilloscope measurements of the buffered sense voltage and shunt voltage. ADC readout and concrete testing with Rev A remain open.
+### Rev A Hardware
 
-[Bench notes, measurements and board photos](validation/2026-12-21/README.md)
+![Assembled PCB](images/pcb-actual-detail.jpg)
 
-![Assembled Rev A analog front end and ADC](images/pcb-actual-detail.jpg)
+### Experimental Setup
+
+![Experimental Setup](images/experimental-setup.jpg)
+
+A three-resistor network emulated a four-terminal
+resistive specimen. A function generator supplied
+1 kHz sinusoidal excitation while a four-channel
+oscilloscope monitored the analog measurement chain.
+
+### Preliminary Validation
+
+| Parameter | Measured |
+|---|---:|
+| Supply voltage | 3.299 V |
+| Current consumption | ~10 mA |
+| Negative supply rail | −2.9 V |
+| ADC internal regulator | 1.799 V |
+| Nominal test resistance | 1,000 Ω |
+| Reconstructed resistance | 987 Ω |
+| Deviation from nominal | 1.30% |
+
+ADC readout, calibration and concrete testing with
+Rev A remain in progress.
+
+[Detailed validation report](validation/2026-12-21/README.md)
